@@ -13,7 +13,7 @@ parametric models and a design template ([also available in colab](https://colab
     - [lampshade](https://fullcontrol.xyz/#/models/ebdc86)  - [open in colab](https://colab.research.google.com/gist/fullcontrol-xyz/589c78de0093698a07ec724af6428f09/fullcontrol-lampshade.ipynb)
 
 2. print-in-place models:
-    - [ripple salamander](ripple_salamander.ipynb) - an articulated, flexible salamander printed in one piece with 22 print-in-place pin joints, ripple-textured body plates and no supports. set up for the Bambu Lab X2D (`printer_name='bambulab_x2d'`) - needs a bed of at least ~230 x 230 mm at full size
+    - [ripple salamander](ripple_salamander.ipynb) - an articulated, flexible salamander printed in one piece with 18 print-in-place pin joints, ripple-textured body plates and no supports. saves gcode (set up for the Bambu Lab X2D, `printer_name='bambulab_x2d'`) or an stl with the joint clearances built in, for slicing in Bambu Studio or any other slicer - needs a bed of at least ~230 x 230 mm at full size
 
 more designs are available on the fullcontrol [gists page](https://gist.github.com/fullcontrol-xyz)
 
